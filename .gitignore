@@ -1,0 +1,86 @@
+# Propuesta: revisar antes de aplicar. No protege archivos ya rastreados.
+# Datos privados (mantener fuera del repositorio)
+[Dd]ataset/
+[Dd]atasets/
+[Mm][Ii][Nn][Ee][Dd][Uu]/
+**/data/raw/
+**/data/private/
+**/data/confidential/
+microdatos/
+private/
+confidential/
+sensitive/
+private_documents/
+documentos_privados/
+borradores/
+drafts/
+consentimientos/
+datos_personales/
+*_private.*
+*_confidential.*
+*_privado.*
+*_confidencial.*
+*.sav
+*.dta
+*.sas7bdat
+*.parquet
+*.feather
+# Bases privadas: no bloquear todo SQL o DB reproducible
+**/db/private/
+**/database/private/
+*.dump
+*.backup
+# Contexto privado
+AGENTS.md
+RESEARCH_CONTEXT.md
+RESEARCH_PROGRESS.md
+# Credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials.json
+secrets.json
+secrets.yaml
+secrets.yml
+service-account*.json
+.ssh/
+.aws/
+# Python, notebooks, experimentos
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.ipynb_checkpoints/
+mlruns/
+mlartifacts/
+wandb/
+checkpoints/
+*.joblib
+*.pkl
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+# Temporales
+~$*
+*.tmp
+*.temp
+*.bak
+*.autosave
+*.swp
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
+logs/
+# PDF, DOCX, CSV, XLSX, ZIP, IPYNB, SQL y DB: revisión explícita antes de staging.
