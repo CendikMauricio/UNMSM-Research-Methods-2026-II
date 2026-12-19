@@ -1,0 +1,23 @@
+{
+  "archive_name": "Resultados_Dataset_ML_Final.zip",
+  "archive_sha256": "33df83faea220163179cc3ec416d320f0ddbcd829f94c5abdb70cc9b94a3106c",
+  "source_files_sha256": {
+    "Flujo.csv": "41cb4d180ca5e280765e4bc9ce1c0d02ce6f521dfba0d95750f883e2e14663e7",
+    "Completitud.csv": "11a4ed418ce975563ae42f5cd8a7da58d2d2e57bd859f32d973c37d53419feb7",
+    "Particiones.csv": "ade2b079eb4110fb55237a96ce024af1b2a3715fa8809c43249195148c14a5b7",
+    "Aceptacion.json": "95282cc10dba58cb1c4ee89d0d2af20d5353f831e6d55103d098da1739802380"
+  },
+  "snapshot_sha256": "3e6bb1bd1022e22ae968d2fdd759196fca4ada3c839a217958fde876226936b0",
+  "source_object": "analytics.dataset_ml_candidate",
+  "database": "tesis_doctoral (PostgreSQL 16; private, not queried by this notebook)",
+  "counts_rounding": "nearest thousand independently, when applicable",
+  "reported_candidate_total_rounded": 22007000,
+  "reported_strict_history_total_rounded": 8553000,
+  "acceptance": {
+    "APROBADO": 7,
+    "APROBADO CON LIMITACIONES": 7,
+    "NO EVALUABLE POR FALTA DE EVIDENCIA": 1
+  },
+  "dictamen": "C",
+  "supervised_outcome_validated": false
+}

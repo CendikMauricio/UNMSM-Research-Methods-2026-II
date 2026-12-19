@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+mlflow.db*
+mlflow_artifacts/
+*.sqlite
+*.sqlite3
+.env
+.env.*
+private/
+Privado/

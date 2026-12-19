@@ -1,0 +1,25 @@
+{
+  "scope": "real aggregate dataset audit",
+  "data_sha256": "3e6bb1bd1022e22ae968d2fdd759196fca4ada3c839a217958fde876226936b0",
+  "code_sha256": "e4136f1b03ea6fcc956543cf058a9056b28f2b1f210144aca9bc92df6735b837",
+  "execution_git_commit": "adb96f9ba8de3fefc7dd74b33cb63f627fdd6973",
+  "source_archive_verified_in_run": false,
+  "same_seed_identical": true,
+  "mlflow_finished_runs": 5,
+  "metrics": {
+    "strict_history_coverage_pct": {
+      "mean": 38.858597,
+      "sample_sd": 0.0
+    },
+    "prior_grade_coverage_pct": {
+      "mean": 69.247546,
+      "sample_sd": 0.0
+    }
+  },
+  "candidate_rows_rounded_sum": 22008000,
+  "strict_history_rows_rounded_sum": 8552000,
+  "reported_candidate_total_rounded": 22007000,
+  "reported_strict_history_total_rounded": 8553000,
+  "training_status": "BLOCKED_NO_VALIDATED_OUTCOME",
+  "predictive_metrics": null
+}
