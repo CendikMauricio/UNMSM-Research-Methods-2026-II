@@ -1,0 +1,9 @@
+report_section,evidence,scope
+1. Dataset and protected attribute,audit_direction.csv; cohort_summary_input.csv,"Candidate records, years/grades; no authorized protected attribute"
+2. Bias in raw data,cohort_coverage_composition.csv; coverage_checks.csv,Descriptive coverage only; outcome label disparity not estimable
+3. Before metrics,coverage_criteria_comparison.csv; metric_availability.csv,Strict-history descriptive baseline; predictive metrics not estimable
+4. Mitigation and justification,mitigation_status.csv,Predictive mitigation not executed
+5. After metrics and trade-off,coverage_criteria_comparison.csv,Alternative observation criterion only; accuracy cost not estimable
+6. Uncertainty,coverage_sensitivity_10_scenarios.csv; coverage_sensitivity_summary.csv,"Descriptive scenario variability, not inferential uncertainty"
+7. Recommendation,researcher interpretation,Refer to ethical and scientific validation conditions
+8. Limitation,metric_availability.csv; audit_direction.csv,"No validated outcome, authorized protected attributes or predictions"

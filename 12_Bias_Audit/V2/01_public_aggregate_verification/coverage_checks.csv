@@ -1,0 +1,10 @@
+indicator,value,unit
+candidate_rows_rounded_annual_sum,22008000.00000000,records
+strict_history_rows_rounded_annual_sum,8552000.00000000,records
+prior_grade_rows_rounded_annual_sum,15240000.00000000,records
+strict_coverage,38.85859687,percent
+without_strict_history,61.14140313,percent
+prior_grade_coverage,69.24754635,percent
+without_prior_grade,30.75245365,percent
+total_variation_year,22.25000927,percentage_points
+strict_coverage_2025_minus_2022,40.10788605,percentage_points

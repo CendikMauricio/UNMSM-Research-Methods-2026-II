@@ -1,0 +1,13 @@
+{
+  "scope": "MINEDU descriptive audit of coverage and composition; no predictive classification or mitigation",
+  "public_source": "https://github.com/CendikMauricio/UNMSM-Research-Methods-2026-II/tree/76ef42af88c1f0d329af1fb76ca1f27da411cc6b/05_NB4_Reproducible_Pipeline/V3",
+  "public_snapshot_sha256": "3e6bb1bd1022e22ae968d2fdd759196fca4ada3c839a217958fde876226936b0",
+  "unit": "candidate record per technical identifier and school year",
+  "counts": "independently rounded to nearest thousand",
+  "python": "3.13.18",
+  "pandas": "2.2.3",
+  "numpy": "2.4.6",
+  "matplotlib": "3.10.0",
+  "supervised_training_executed": false,
+  "database_accessed": false
+}

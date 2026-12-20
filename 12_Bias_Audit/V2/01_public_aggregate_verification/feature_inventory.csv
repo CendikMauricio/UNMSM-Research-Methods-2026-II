@@ -1,0 +1,8 @@
+field,documented_role,control
+grupo_tecnico,internal linkage identifier,exclude from predictors and exports
+cohorte,school year,descriptive stratum
+grado_t,current grade,"potential predictor, subject to timing validation"
+grado_t_1,previous secondary grade,prior availability; no automatic eligibility
+meses_reportados_t_1,months with eligible reports,not actual attendance
+school interruption outcome,validated binary target,not available
+protected demographic attributes,authorized group attributes,not established

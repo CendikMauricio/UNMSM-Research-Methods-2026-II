@@ -1,0 +1,4 @@
+method,family,status,prerequisite
+Reweighing,pre-processing,not executed,validated labels and authorized groups required
+ExponentiatedGradient / EqualizedOdds,in-processing,not executed,validated labels and group error rates required
+Reject Option Classification,post-processing,not executed,valid scores and separate validation set required

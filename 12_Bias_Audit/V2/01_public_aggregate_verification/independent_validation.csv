@@ -1,0 +1,5 @@
+criterion,metric,independent_value,vectorized_value,match
+strict_history_rows,coverage_pct,38.85859687,38.85859687,True
+strict_history_rows,composition_tv_pp,22.25000927,22.25000927,True
+prior_grade_rows,coverage_pct,69.24754635,69.24754635,True
+prior_grade_rows,composition_tv_pp,11.75936023,11.75936023,True

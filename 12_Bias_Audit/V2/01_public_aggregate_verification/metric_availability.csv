@@ -1,0 +1,6 @@
+indicator,status,reason
+Coverage and composition,estimable_descriptive,rounded aggregate counts
+Label disparate impact and statistical parity,not_estimable,validated outcome and authorized group labels absent
+"Prediction accuracy, TPR, FPR, AOD and equalized odds",not_estimable,validated labels and model predictions absent
+Calibration,not_estimable,validated outcomes and probabilities absent
+Before/after predictive mitigation,not_executed,supervised learning suspended
